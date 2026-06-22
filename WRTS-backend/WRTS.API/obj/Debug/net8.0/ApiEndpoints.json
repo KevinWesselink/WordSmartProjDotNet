@@ -1,0 +1,12 @@
+[
+  {
+    "ContainingType": "WordListController",
+    "Method": "GetWords",
+    "RelativePath": "api/WordList",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]
